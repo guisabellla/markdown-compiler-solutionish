@@ -1,8 +1,8 @@
 # Markdown to HTML compiler
 
-![](https://github.com/guisabellla/markdown-compiler/workflows/doctests/badge.svg)&nbsp;
-![](https://github.com/guisabellla/markdown-compiler/workflows/flake8/badge.svg)&nbsp;
-![](https://github.com/guisabellla/markdown-compiler/workflows/command_line/badge.svg)&nbsp;
+![](https://github.com/guisabellla/markdown-compiler-solutionish/workflows/doctests/badge.svg)&nbsp;
+![](https://github.com/guisabellla/markdown-compiler-solutionish/workflows/flake8/badge.svg)&nbsp;
+![](https://github.com/guisabellla/markdown-compiler-solutionish/workflows/command_line/badge.svg)&nbsp;
 
 A simple project for converting markdown files to HTML.
 
